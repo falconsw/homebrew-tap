@@ -1,6 +1,6 @@
 cask "supurucu" do
-  version "0.6.0"
-  sha256 "2c35142de332e4ffa2fdf2be218c514f8e23e2b965ff781ac7eb36ff11488665"
+  version "0.6.1"
+  sha256 "dd1bb8083e43860ed34386f9abcee761bf54988b649be48e09408a52470c8382"
 
   url "https://github.com/falconsw/homebrew-tap/releases/download/supurucu-v#{version}/Supurucu-#{version}.dmg"
   name "Süpürücü"
